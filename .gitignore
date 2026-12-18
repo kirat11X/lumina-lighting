@@ -13,8 +13,8 @@ app/android/capacitor-cordova-android-plugins/
 app/android/local.properties
 *.iml
 
-# Large Desktop Binary (GitHub warns >50MB; publish EXE via GitHub Releases)
-releases/*.exe
+# Keep only the updated v2 promo in git; ignore legacy v1 draft
+releases/Lumina-Promo.mp4
 
 # OS & Editor Artifacts
 .DS_Store
